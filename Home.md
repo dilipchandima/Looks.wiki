@@ -3,6 +3,7 @@
 ## Looks Project
 
 - [Task](wiki/Task)
+- [Demo](wiki/Demo)
 
 ## Implementation Guide
 

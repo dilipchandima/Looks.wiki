@@ -1,6 +1,7 @@
 ## Looks Project
 
 - [Task](Task)
+- [Demo](Demo)
 
 ## Implementation Guide
 
