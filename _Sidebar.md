@@ -1,13 +1,13 @@
 ## Looks Project
 
-- [Task](wiki/Task)
+- [Task](Task)
 
 ## Implementation Guide
 
-- [Getting-Started](wiki/Getting-Started)
-- [Implementation](wiki/Implementation)
-- [LooksCamera Component](wiki/LooksCamera-Component)
+- [Getting-Started](Getting-Started)
+- [Implementation](Implementation)
+- [LooksCamera Component](LooksCamera-Component)
 
 ## Future Improvements
 
-- [Future Improvements](wiki/Future-Improvements)
+- [Future Improvements](Future-Improvements)
