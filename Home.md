@@ -1,3 +1,5 @@
+[[/images/appIcon.jpeg|Looks App]]
+
 ## Looks Project
 
 - [Task](wiki/Task)
