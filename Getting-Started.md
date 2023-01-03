@@ -40,3 +40,14 @@ Start the metro server
 ```sh
 yarn start
 ```
+
+Open the `Looks.xcworkspace` file from `Looks/ios`
+
+[[/images/Finder.png|Finder]]
+
+Select the plugged in device from the list and run the project
+
+[[/images/SelectDevice.png|Finder]]
+
+Cheers <3
+You can see the project is starting in your device
