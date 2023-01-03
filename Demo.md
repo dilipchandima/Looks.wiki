@@ -1,1 +1,1 @@
-[[/videos/demo.MP4|Looks App Demo]]
+[[/images/demo.gif|Looks App Demo]]
