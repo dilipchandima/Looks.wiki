@@ -29,7 +29,7 @@ Install `Pods`
 npx pod-install ios
 ```
 
-now you are ready to run the project ! :)
+now you are ready to run the project ! :smiley:
 
 ### Run the project
 
@@ -49,5 +49,5 @@ Select the plugged in device from the list and run the project
 
 [[/images/SelectDevice.png|Finder]]
 
-Cheers <3
+Cheers :beers:
 You can see the project is starting in your device
