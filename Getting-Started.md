@@ -1,1 +1,5 @@
-# How To Run Locally
+### clone the repo
+
+### install dependencies
+
+### run the project
