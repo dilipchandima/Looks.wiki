@@ -1,37 +1,27 @@
-## React native native components
+## Folder Structure
 
-In this project the camera component is developed using [React Native iOS Native UI Components](https://reactnative.dev/docs/native-components-ios).
-The native code of the Camera view is developed using Swift (it is provided in the task) - [gist](https://gist.github.com/ArsenyYankovsky/212c62e2915b9ca6c0cc4822d5a3399a), to bridge the native camera view with React Native we need following implementation,
+This is the folder structure of the application, the root folder is `src` which contains all the source files.
 
-because we are using swift to implement the view we need to create a bridging header to objectiveC, and we need to implement Swift Manager class which look like this,
-
-```swift
-//LooksCameraManager.swift
-
-import Foundation
-import UIKit
-
-@objc(LooksCameraManager)
-class LooksCameraManager: RCTViewManager {
-
-  private var looksCamera = LooksCamera()
-
-  override func view() -> UIView {
-    return looksCamera;
-  }
-
-  @objc func takePhoto(){
-    looksCamera.takePhoto()
-  }
-
-  override static func requiresMainQueueSetup() -> Bool {
-    return true
-  }
-}
+```
+src
+├── components
+│   └── LooksCamera
+│       └── components
+├── navigation
+├── res
+│   └── icons
+├── screens
+└── store
 ```
 
-We need to
-
-## Components
+| Folder Name | Description                                                                                                                                                       |
+| ----------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| components  | This folder contains all the components which need to implement the UI                                                                                            |
+| navigation  | This contains the navigation components and logics, we can have the authorization logics that wchich screens need to show when login and to which user privileges |
+| res         | All the theme related files, images, SVGs, will be placed here                                                                                                    |
+| screens     | This contains the React Native app screens (in this case `Camera Screen` and `Result Screen`)                                                                     |
+| store       | This contains the state of the application, the React Context related files (context, providers, hooks) or Redux related files (saga, reducers ...)               |
 
 ## Code quality standards
+
+To maintain the code quality, `ESLint` and the `Pritter` is configured, this will help to maintain same code standards everywhere, and also when commit the new changes the lintings will be check using a `pre-commit` hook
