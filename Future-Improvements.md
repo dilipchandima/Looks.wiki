@@ -6,7 +6,7 @@ we can use [commitizen](https://www.npmjs.com/package/commitizen) and this will 
 
 Here we are developing common components so, we can use the [Storybook](https://storybook.js.org/) to showcase our components, that will be very easy to document the component
 
-we can create our own design system and publish a `npm` module as well
+we can create our own design system and publish as a `npm` module
 
 ## Build Pipelines
 
