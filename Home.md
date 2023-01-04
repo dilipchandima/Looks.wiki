@@ -1,4 +1,4 @@
-[[/images/appIcon.jpeg|Looks App]]
+[[/images/header.png|Looks App]]
 
 ## Looks Project
 

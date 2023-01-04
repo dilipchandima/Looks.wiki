@@ -1,4 +1,4 @@
-### Clone the repo
+## Clone the repo
 
 you can clone the git repository using following command
 
@@ -6,7 +6,7 @@ you can clone the git repository using following command
 git clone https://github.com/dilipchandima/Looks.git
 ```
 
-### Install dependencies
+## Install dependencies
 
 The dependencies of this project is maintain using `yarn`
 to install the dependencies you need to enter following commands from your working directory
@@ -31,7 +31,7 @@ npx pod-install ios
 
 now you are ready to run the project ! :smiley:
 
-### Run the project
+## Run the project
 
 To run the project you need to start the metro server and run the project on iOS, and because we are using iOS `ARKit` you need to connect a iphone and run this project using XCode
 
@@ -50,4 +50,5 @@ Select the plugged in device from the list and run the project
 [[/images/SelectDevice.png|Finder]]
 
 Cheers :beers:
+
 You can see the project is starting in your device
