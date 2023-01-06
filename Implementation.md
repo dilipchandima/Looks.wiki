@@ -3,15 +3,19 @@
 This is the folder structure of the application, the root folder is `src` which contains all the source files.
 
 ```
-src
-├── components
-│   └── LooksCamera
-│       └── components
-├── navigation
-├── res
-│   └── icons
-├── screens
-└── store
+├── src
+│   ├── navigation
+│   ├── res
+│   │   └── icons
+│   ├── store
+│   ├── components
+│   │   └── LooksCamera
+│   │       └── components
+│   └── screens
+└── test
+    ├── components
+    └── screens
+
 ```
 
 | Folder Name | Description                                                                                                                                                           |
@@ -21,6 +25,7 @@ src
 | res         | All the theme related files, colors, font constants, images, SVGs, will be placed here                                                                                |
 | screens     | This contains the React Native app screens (in this case `Camera Screen` and `Result Screen`)                                                                         |
 | store       | This contains the state of the application, the React Context related files (context, providers, hooks) or Redux related files (saga, reducers ...)                   |
+| test        | This folder contains all the unit test and component testing and also this should maintain same folder structure as `src` folder                                      |
 
 ## Code quality standards
 
